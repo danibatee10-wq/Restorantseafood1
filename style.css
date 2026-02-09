@@ -1,0 +1,121 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(to right, #f8fafc, #e0f2fe);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 85%;
+    max-width: 900px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #0369a1;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+th {
+    background: #0284c7;
+    color: white;
+    padding: 14px;
+    font-size: 15px;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+tr:hover {
+    background: #f0f9ff;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 16px;
+    margin: 8px 4px;
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.tambah {
+    background: #22c55e;
+    color: white;
+}
+
+.tambah:hover {
+    background: #16a34a;
+}
+
+.edit {
+    background: #facc15;
+    color: black;
+}
+
+.edit:hover {
+    background: #eab308;
+}
+
+.hapus {
+    background: #ef4444;
+    color: white;
+}
+
+.hapus:hover {
+    background: #dc2626;
+}
+
+form {
+    margin-top: 15px;
+}
+
+form label {
+    font-weight: 600;
+    display: block;
+    margin-top: 12px;
+    color: #334155;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border-radius: 12px;
+    border: 1px solid #cbd5e1;
+    outline: none;
+}
+
+form input:focus,
+form select:focus {
+    border-color: #0284c7;
+    box-shadow: 0px 0px 6px rgba(2,132,199,0.4);
+}
+
+form button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 16px;
+}
